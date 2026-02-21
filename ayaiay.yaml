@@ -1,0 +1,40 @@
+apiVersion: v1
+kind: Pack
+metadata:
+  name: retirement-projection
+  version: 1.0.0
+  display_name: Renten- & Pensionsprojektion
+  description: Renten- und Pensionsplanung mit groben Projektionen. Berechnet Rentenluecke, Entnahmerate, Kapitalbedarf und
+    flexible Pensionierungsoptionen. Schweizer Kontext als Standard (AHV, BVG, 3a).
+  repository: https://github.com/philippfrenzel/retirement-projection
+  license: MIT
+  author:
+    name: Philipp Frenzel
+  keywords:
+  - retirement
+  - pension
+  - projection
+  - swiss-finance
+  - ahv
+  - bvg
+  - fire
+spec:
+  skills:
+  - name: retirement-projection
+    display_name: Renten- & Pensionsprojektion
+    description: Renten- und Pensionsplanung mit groben Projektionen. Berechnet Rentenluecke, Entnahmerate, Kapitalbedarf
+      und flexible Pensionierungsoptionen. Schweizer Kontext als Standard (AHV, BVG, 3a).
+    path: ./skills/SKILL.md
+    tags:
+    - rente
+    - pension
+    - vorsorge
+    - projektion
+  instructions:
+  - name: swiss-retirement-reference
+    display_name: Swiss Retirement Reference
+    description: Referenzdaten fuer Renten- & Pensionsprojektion.
+    path: ./references/swiss-retirement-reference.md
+    tags:
+    - rente
+    - pension
